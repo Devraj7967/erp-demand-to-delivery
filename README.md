@@ -70,12 +70,4 @@ cd ../frontend
 npm run dev
 ```
 
-## Demo Credentials
-
-- Admin: `admin@erp.local` / `password123`
-- Sales User: `sales@erp.local` / `password123`
-- Purchase User: `purchase@erp.local` / `password123`
-- Manufacturing User: `manufacturing@erp.local` / `password123`
-- Inventory Manager: `inventory@erp.local` / `password123`
-- Business Owner: `owner@erp.local` / `password123`
 
